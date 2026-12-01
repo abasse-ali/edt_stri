@@ -1,117 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "start": "07h45",
-    "end": "09h45",
-    "titre": "Res. Entreprise - TPC - TG",
-    "room": "U3-306",
-    "prof": "Inconnu"
-  },
-  {
-    "date": "2026-11-23",
-    "start": "10h00",
-    "end": "12h00",
-    "titre": "Informatique (André AOUN)",
-    "room": "U3-Amphi",
-    "prof": "André AOUN"
-  },
-  {
-    "date": "2026-11-23",
-    "start": "13h30",
-    "end": "15h30",
-    "titre": "Informatique (ME & Olfa MECHI)",
-    "room": "U3-307/308",
-    "prof": "ME & Olfa MECHI"
-  },
-  {
-    "date": "2026-11-23",
-    "start": "15h45",
-    "end": "18h45",
-    "titre": "Adm linux (Philippe LATU)",
-    "room": "U3-307/308",
-    "prof": "Philippe LATU"
-  },
-  {
-    "date": "2026-11-24",
-    "start": "10h00",
-    "end": "12h00",
-    "titre": "O de mod info (Andréi ANDRÉI)",
-    "room": "visio",
-    "prof": "Andréi ANDRÉI"
-  },
-  {
-    "date": "2026-11-24",
-    "start": "13h30",
-    "end": "15h30",
-    "titre": "Anglais (Gérard ROUZIES)",
-    "room": "4A-K02",
-    "prof": "Gérard ROUZIES"
-  },
-  {
-    "date": "2026-11-24",
-    "start": "15h45",
-    "end": "18h45",
-    "titre": "Adm linux (Philippe LATU)",
-    "room": "U3-307/308",
-    "prof": "Philippe LATU"
-  },
-  {
-    "date": "2026-11-25",
-    "start": "07h45",
-    "end": "09h00",
-    "titre": "Gestion/PPP (AU3-306",
-    "room": "Non attribuée",
-    "prof": "Inconnu"
-  },
-  {
-    "date": "2026-11-25",
-    "start": "09h00",
-    "end": "12h00",
-    "titre": "Tech. de trans. (TPC)",
-    "room": "U4-307/308",
-    "prof": "TPC"
-  },
-  {
-    "date": "2026-11-25",
-    "start": "13h30",
-    "end": "15h30",
-    "titre": "Res. Entreprise - TPC - TG",
-    "room": "Non attribuée",
-    "prof": "Inconnu"
-  },
-  {
-    "date": "2026-11-25",
-    "start": "15h45",
-    "end": "18h45",
-    "titre": "Tech. de trans. (TPB) (Eric GONNEAU)",
-    "room": "U4-307/308",
-    "prof": "Eric GONNEAU"
-  },
-  {
-    "date": "2026-11-26",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-11-26",
-    "start": "10h00",
-    "end": "12h00",
-    "titre": "BE/Projet -L3 non alternants (André AOUN)",
-    "room": "U3-306",
-    "prof": "André AOUN"
-  },
-  {
-    "date": "2026-11-27",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
     "date": "2026-11-30",
     "start": "07h45",
     "end": "09h45",
@@ -238,5 +126,189 @@
     "titre": "Travail en autonomie",
     "room": "Non attribuée",
     "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-07",
+    "start": "",
+    "end": "",
+    "titre": "Alternant en entreprise",
+    "room": "",
+    "prof": ""
+  },
+  {
+    "date": "2026-12-07",
+    "start": "09h00",
+    "end": "12h00",
+    "titre": "Travail en autonomie",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-07",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "[GB] Informatique (Olfa MECHI)",
+    "room": "U3-306",
+    "prof": "Olfa MECHI"
+  },
+  {
+    "date": "2026-12-08",
+    "start": "",
+    "end": "",
+    "titre": "Alternant en entreprise",
+    "room": "",
+    "prof": ""
+  },
+  {
+    "date": "2026-12-08",
+    "start": "09h00",
+    "end": "12h00",
+    "titre": "Travail en autonomie",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-09",
+    "start": "",
+    "end": "",
+    "titre": "Alternant en entreprise",
+    "room": "",
+    "prof": ""
+  },
+  {
+    "date": "2026-12-09",
+    "start": "09h30",
+    "end": "12h00",
+    "titre": "Res. Entreprise - TPB (Thierry GAYRAUD)",
+    "room": "Non attribuée",
+    "prof": "Thierry GAYRAUD"
+  },
+  {
+    "date": "2026-12-09",
+    "start": "15h45",
+    "end": "18h45",
+    "titre": "Tech. de trans. - TPB (Eric GONNEAU)",
+    "room": "Non attribuée",
+    "prof": "Eric GONNEAU"
+  },
+  {
+    "date": "2026-12-10",
+    "start": "",
+    "end": "",
+    "titre": "Alternant en entreprise",
+    "room": "",
+    "prof": ""
+  },
+  {
+    "date": "2026-12-10",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "BE/Projet -L3 non alternants (André AOUN)",
+    "room": "U3-306",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2026-12-11",
+    "start": "",
+    "end": "",
+    "titre": "Alternant en entreprise",
+    "room": "",
+    "prof": ""
+  },
+  {
+    "date": "2026-12-11",
+    "start": "09h00",
+    "end": "12h00",
+    "titre": "Travail en autonomie",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-14",
+    "start": "",
+    "end": "",
+    "titre": "Alternant en entreprise",
+    "room": "",
+    "prof": ""
+  },
+  {
+    "date": "2026-12-14",
+    "start": "09h00",
+    "end": "12h00",
+    "titre": "Travail en autonomie",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-14",
+    "start": "13h30",
+    "end": "16h30",
+    "titre": "Travail en autonomie",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-15",
+    "start": "",
+    "end": "",
+    "titre": "Alternant en entreprise",
+    "room": "",
+    "prof": ""
+  },
+  {
+    "date": "2026-12-15",
+    "start": "09h00",
+    "end": "12h00",
+    "titre": "Travail en autonomie",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-15",
+    "start": "13h30",
+    "end": "16h30",
+    "titre": "Travail en autonomie",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-16",
+    "start": "",
+    "end": "",
+    "titre": "Alternant en entreprise",
+    "room": "",
+    "prof": ""
+  },
+  {
+    "date": "2026-12-16",
+    "start": "09h30",
+    "end": "12h00",
+    "titre": "Res. Entreprise - TPB (Thierry GAYRAUD)",
+    "room": "Non attribuée",
+    "prof": "Thierry GAYRAUD"
+  },
+  {
+    "date": "2026-12-17",
+    "start": "",
+    "end": "",
+    "titre": "Alternant en entreprise",
+    "room": "",
+    "prof": ""
+  },
+  {
+    "date": "2026-12-17",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Res. Entreprise - TPB (KINX5AC3) - TG",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-18",
+    "start": "",
+    "end": "",
+    "titre": "Alternant en entreprise",
+    "room": "",
+    "prof": ""
   }
 ]
