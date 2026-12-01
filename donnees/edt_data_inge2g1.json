@@ -60,7 +60,7 @@
     "start": "10h00",
     "end": "12h00",
     "titre": "[EXAMEN] BD (Riad MOKADEM)",
-    "room": "U3-Amphi",
+    "room": "(Reporté)",
     "prof": "Riad MOKADEM"
   },
   {
@@ -68,7 +68,7 @@
     "start": "13h30",
     "end": "15h30",
     "titre": "Gestion (Séverine LALANDE)",
-    "room": "U3-Amphi",
+    "room": "Visio",
     "prof": "Séverine LALANDE"
   },
   {
@@ -130,10 +130,18 @@
   {
     "date": "2026-12-04",
     "start": "13h30",
-    "end": "16h30",
-    "titre": "[EXAMEN] Rés. Mobiles / Tel. Mobiles (Yannick PTAK)",
-    "room": "U3-Amphi",
+    "end": "14h45",
+    "titre": "[EXAMEN] Tel. Mobiles (Yannick PTAK)",
+    "room": "Non attribuée",
     "prof": "Yannick PTAK"
+  },
+  {
+    "date": "2026-12-04",
+    "start": "14h45",
+    "end": "16h30",
+    "titre": "[EXAMEN] BD (Riad MOKADEM)",
+    "room": "U3-Amphi",
+    "prof": "Riad MOKADEM"
   },
   {
     "date": "2026-12-07",
