@@ -180,7 +180,7 @@
     "start": "07h45",
     "end": "09h45",
     "titre": "BE (M1 non alternants)",
-    "room": "U3-307",
+    "room": "U3-306",
     "prof": "M1 non alternants"
   },
   {
@@ -195,9 +195,9 @@
     "date": "2026-12-08",
     "start": "13h30",
     "end": "15h30",
-    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
-    "room": "Non attribuée",
-    "prof": "Travail en autonomie"
+    "titre": "SHS",
+    "room": "U3-306",
+    "prof": "Inconnu"
   },
   {
     "date": "2026-12-08",
@@ -292,11 +292,171 @@
     "start": "13h30",
     "end": "15h30",
     "titre": "BE (M1 non alternants)",
-    "room": "U3-307",
+    "room": "U3-306",
     "prof": "M1 non alternants"
   },
   {
     "date": "2026-12-11",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
+    "room": "Non attribuée",
+    "prof": "Travail en autonomie"
+  },
+  {
+    "date": "2026-12-14",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Anglais",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-14",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "LV2",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-14",
+    "start": "13h30",
+    "end": "14h45",
+    "titre": "[EXAMEN] Gestion (Carole JEAN-AMANS)",
+    "room": "U3-Amphi",
+    "prof": "Carole JEAN-AMANS"
+  },
+  {
+    "date": "2026-12-14",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Gestion (OA - Capgemini)",
+    "room": "U3-Amphi",
+    "prof": "OA - Capgemini"
+  },
+  {
+    "date": "2026-12-15",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
+    "room": "Non attribuée",
+    "prof": "Travail en autonomie"
+  },
+  {
+    "date": "2026-12-15",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
+    "room": "Non attribuée",
+    "prof": "Travail en autonomie"
+  },
+  {
+    "date": "2026-12-15",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "BE (M1 non alternants)",
+    "room": "U3-306",
+    "prof": "M1 non alternants"
+  },
+  {
+    "date": "2026-12-15",
+    "start": "15h45",
+    "end": "18h45",
+    "titre": "MCPR (PT ou CT)",
+    "room": "U3-307/308",
+    "prof": "PT ou CT"
+  },
+  {
+    "date": "2026-12-16",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
+    "room": "Non attribuée",
+    "prof": "Travail en autonomie"
+  },
+  {
+    "date": "2026-12-16",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
+    "room": "Non attribuée",
+    "prof": "Travail en autonomie"
+  },
+  {
+    "date": "2026-12-16",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Gestion (OA - Capgemini)",
+    "room": "U3-110",
+    "prof": "OA - Capgemini"
+  },
+  {
+    "date": "2026-12-16",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "SHS",
+    "room": "U3-306",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2026-12-17",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
+    "room": "Non attribuée",
+    "prof": "Travail en autonomie"
+  },
+  {
+    "date": "2026-12-17",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "BE (M1 non alternants)",
+    "room": "U3-306",
+    "prof": "M1 non alternants"
+  },
+  {
+    "date": "2026-12-17",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "[EXAMEN] Gestion (Séverine LALANDE)",
+    "room": "U3-Amphi",
+    "prof": "Séverine LALANDE"
+  },
+  {
+    "date": "2026-12-17",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Sport (Ingé)",
+    "room": "Non attribuée",
+    "prof": "Ingé"
+  },
+  {
+    "date": "2026-12-18",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
+    "room": "Non attribuée",
+    "prof": "Travail en autonomie"
+  },
+  {
+    "date": "2026-12-18",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
+    "room": "Non attribuée",
+    "prof": "Travail en autonomie"
+  },
+  {
+    "date": "2026-12-18",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
+    "room": "Non attribuée",
+    "prof": "Travail en autonomie"
+  },
+  {
+    "date": "2026-12-18",
     "start": "15h45",
     "end": "17h45",
     "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
