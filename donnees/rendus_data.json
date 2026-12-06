@@ -12,6 +12,18 @@
     "provenance": "eFormation STRI"
   },
   {
+    "date": "2026-12-31",
+    "start": "00h00",
+    "end": "00h00",
+    "uid": "2409@www.stri.fr/eformation",
+    "echeance": true,
+    "titre": "Bureau d'études doit être rendu",
+    "room": "",
+    "prof": "Télécommunications mobiles : 3GPP",
+    "description": "Cours : Télécommunications mobiles : 3GPP",
+    "provenance": "eFormation STRI"
+  },
+  {
     "date": "2027-01-03",
     "start": "22h00",
     "end": "22h00",
