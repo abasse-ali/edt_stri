@@ -27,8 +27,8 @@
     "date": "2026-12-07",
     "start": "15h45",
     "end": "19h30",
-    "titre": "Gestion (CJA) - Dépt. Odontologie",
-    "room": "Salle 415b",
+    "titre": "Gestion (CJA) Dépt. Odontologie",
+    "room": "Salle 415b -",
     "prof": "Inconnu"
   },
   {
@@ -44,7 +44,7 @@
     "start": "10h00",
     "end": "12h00",
     "titre": "Gestion (Carole JEAN-AMANS)",
-    "room": "U3-Amphi",
+    "room": "Salle 416 B",
     "prof": "Carole JEAN-AMANS"
   },
   {
@@ -84,7 +84,7 @@
     "start": "13h30",
     "end": "15h30",
     "titre": "Gestion (OA - Capgemini)",
-    "room": "U3-Amphi",
+    "room": "Salle 316",
     "prof": "OA - Capgemini"
   },
   {
@@ -116,7 +116,7 @@
     "start": "13h30",
     "end": "15h30",
     "titre": "Gestion (Séverine LALANDE)",
-    "room": "U3-Amphi",
+    "room": "Salle 316",
     "prof": "Séverine LALANDE"
   },
   {
@@ -140,7 +140,7 @@
     "start": "10h00",
     "end": "12h00",
     "titre": "Gestion (OA - Capgemini)",
-    "room": "U3-110",
+    "room": "Salle 315",
     "prof": "OA - Capgemini"
   },
   {
@@ -180,7 +180,7 @@
     "start": "13h30",
     "end": "14h45",
     "titre": "[EXAMEN] Gestion (Carole JEAN-AMANS)",
-    "room": "U3-Amphi",
+    "room": "Salle 315",
     "prof": "Carole JEAN-AMANS"
   },
   {
@@ -188,7 +188,7 @@
     "start": "15h45",
     "end": "17h45",
     "titre": "Gestion (OA - Capgemini)",
-    "room": "U3-Amphi",
+    "room": "Salle 416 A",
     "prof": "OA - Capgemini"
   },
   {
@@ -244,7 +244,7 @@
     "start": "13h30",
     "end": "15h30",
     "titre": "Gestion (OA - Capgemini)",
-    "room": "U3-110",
+    "room": "Salle 416 A",
     "prof": "OA - Capgemini"
   },
   {
@@ -276,7 +276,7 @@
     "start": "13h30",
     "end": "15h30",
     "titre": "[EXAMEN] Gestion (Séverine LALANDE)",
-    "room": "U3-Amphi",
+    "room": "Salle 315",
     "prof": "Séverine LALANDE"
   },
   {
