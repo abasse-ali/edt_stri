@@ -113,11 +113,11 @@
   },
   {
     "date": "2026-12-15",
-    "start": "09h00",
+    "start": "08h45",
     "end": "12h00",
-    "titre": "BE/Projets",
-    "room": "Non attribuée",
-    "prof": "Inconnu"
+    "titre": "Phy (Télécoms) (BJT)",
+    "room": "U3-306",
+    "prof": "BJT"
   },
   {
     "date": "2026-12-15",
@@ -129,10 +129,18 @@
   },
   {
     "date": "2026-12-16",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Phy (Réseaux) (Rahim KACIMI)",
+    "room": "U2-Vandel",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2026-12-16",
     "start": "13h30",
     "end": "16h00",
     "titre": "Res. Entreprise - TPA (Thierry GAYRAUD)",
-    "room": "Non attribuée",
+    "room": "U3-306",
     "prof": "Thierry GAYRAUD"
   },
   {
@@ -140,16 +148,8 @@
     "start": "07h45",
     "end": "09h45",
     "titre": "Res. Entreprise - TPA (Thierry GAYRAUD)",
-    "room": "Non attribuée",
+    "room": "U3-306",
     "prof": "Thierry GAYRAUD"
-  },
-  {
-    "date": "2026-12-17",
-    "start": "10h00",
-    "end": "12h00",
-    "titre": "[EXAMEN] Phy (Réseaux) (KUPT5BB3)",
-    "room": "Non attribuée",
-    "prof": "KUPT5BB3"
   },
   {
     "date": "2026-12-17",
