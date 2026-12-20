@@ -307,6 +307,28 @@ def controler_completude(rap, orphelins):
                  f"{len(salles)} salle(s) sans cours : " + " | ".join(salles[:4]))
 
 
+def jours_ouvres_manquants(dates):
+    """Jours ouvrés absents entre la première et la dernière journée lues,
+    semaines entières exceptées.
+
+    Une lacune signale une bande de journée manquée : les 14, 15 et 16/10
+    perdus le 24/09, dans une semaine dont le lundi et le mardi étaient lus.
+    Mais une semaine absente EN ENTIER est une semaine de vacances : le PDF de
+    décembre passe du vendredi 18/12 au lundi 04/01, dates écrites en toutes
+    lettres, et la CI a refusé de publier pendant quatre jours. On ne compte
+    donc que les trous des semaines dont au moins une journée est lue.
+    """
+    presentes = set(dates)
+    lundis_lus = {d - timedelta(days=d.weekday()) for d in presentes}
+    manquants, jour = [], min(presentes)
+    while jour <= max(presentes):
+        lundi = jour - timedelta(days=jour.weekday())
+        if jour.weekday() < 5 and jour not in presentes and lundi in lundis_lus:
+            manquants.append(jour)
+        jour += timedelta(days=1)
+    return manquants
+
+
 def controler_pdf(rap, promo, zones, cellules, fonds):
     """Les journées et les cellules ont-elles été correctement repérées ?"""
     rap.bloc("Lecture du PDF")
@@ -324,16 +346,9 @@ def controler_pdf(rap, promo, zones, cellules, fonds):
         rap.verifier(len(ouvres) == len(dates), "que des jours ouvrés",
                      "lundi à vendredi",
                      f"{len(dates) - len(ouvres)} week-end(s) détecté(s)")
-        # Une lacune d'un jour ouvré signale une bande de journée manquée.
-        manquants = []
-        for veille, lendemain in zip(dates, dates[1:]):
-            jour = veille + timedelta(days=1)
-            while jour < lendemain:
-                if jour.weekday() < 5:
-                    manquants.append(jour.strftime("%d/%m"))
-                jour += timedelta(days=1)
+        manquants = [j.strftime("%d/%m") for j in jours_ouvres_manquants(dates)]
         rap.verifier(not manquants, "aucun jour ouvré manquant",
-                     "suite continue",
+                     "suite continue, vacances mises à part",
                      f"{len(manquants)} absent(s) : {', '.join(manquants[:6])}")
 
     rap.verifier(bool(cellules), "cellules repérées", f"{len(cellules)} cases")

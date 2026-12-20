@@ -268,14 +268,30 @@ def une_semaine_coupee_en_deux_pages_garde_ses_journees():
         assert dates, f"{promo} : aucune journée lue"
         egal(len(dates), len(set(dates)), f"{promo} : une date apparaît deux fois")
 
-        manquants, jour = [], dates[0]
-        while jour <= dates[-1]:
-            if jour.weekday() < 5 and jour not in dates:
-                manquants.append(jour.strftime("%d/%m"))
-            jour += timedelta(days=1)
+        manquants = [j.strftime("%d/%m")
+                     for j in verif_edt.jours_ouvres_manquants(dates)]
         assert not manquants, (
             f"{promo} : {len(manquants)} jour(s) ouvré(s) manquant(s) — "
             f"{', '.join(manquants[:5])}")
+
+
+@test
+def deux_semaines_de_vacances_ne_sont_pas_des_journees_perdues():
+    """Décembre 2026 : M1 et L3 passent du vendredi 18/12 au lundi 04/01. Le
+    contrôle prenait ces dix jours pour des bandes manquées, et la CI a refusé
+    de publier du 16 au 20/12. Un trou DANS une semaine lue reste une panne."""
+    def semaine(lundi):
+        return [lundi + timedelta(days=i) for i in range(5)]
+
+    noel = semaine(datetime(2026, 12, 14)) + semaine(datetime(2027, 1, 4))
+    egal(verif_edt.jours_ouvres_manquants(noel), [],
+         "deux semaines entières absentes : des vacances")
+
+    # Le cas du 24/09 : lundi et mardi lus, la suite de la semaine perdue.
+    perdue = semaine(datetime(2026, 10, 5)) + semaine(datetime(2026, 10, 12))[:2] \
+        + semaine(datetime(2026, 10, 19))
+    egal([j.day for j in verif_edt.jours_ouvres_manquants(perdue)], [14, 15, 16],
+         "trois journées perdues dans une semaine lue")
 
 
 @test
