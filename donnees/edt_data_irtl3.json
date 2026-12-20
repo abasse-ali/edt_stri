@@ -1,101 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-12-07",
-    "start": "09h00",
-    "end": "12h00",
-    "titre": "Travail en autonomie",
-    "room": "Non attribuée",
-    "prof": "Inconnu"
-  },
-  {
-    "date": "2026-12-07",
-    "start": "13h30",
-    "end": "15h30",
-    "titre": "[GB] Informatique (Olfa MECHI)",
-    "room": "U3-306",
-    "prof": "Olfa MECHI"
-  },
-  {
-    "date": "2026-12-08",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-12-08",
-    "start": "09h00",
-    "end": "12h00",
-    "titre": "Travail en autonomie",
-    "room": "Non attribuée",
-    "prof": "Inconnu"
-  },
-  {
-    "date": "2026-12-09",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-12-09",
-    "start": "09h30",
-    "end": "12h00",
-    "titre": "Res. Entreprise - TPB (TG) reporté",
-    "room": "Non attribuée",
-    "prof": "Inconnu"
-  },
-  {
-    "date": "2026-12-09",
-    "start": "15h45",
-    "end": "18h30",
-    "titre": "Tech. de trans. - TPB (EG) reporté",
-    "room": "Non attribuée",
-    "prof": "Inconnu"
-  },
-  {
-    "date": "2026-12-10",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-12-10",
-    "start": "13h30",
-    "end": "15h30",
-    "titre": "BE/Projet -L3 non alternants (André AOUN)",
-    "room": "U3-306",
-    "prof": "André AOUN"
-  },
-  {
-    "date": "2026-12-11",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-12-11",
-    "start": "09h00",
-    "end": "12h00",
-    "titre": "Travail en autonomie",
-    "room": "Non attribuée",
-    "prof": "Inconnu"
-  },
-  {
     "date": "2026-12-14",
     "start": "",
     "end": "",
@@ -107,17 +11,17 @@
     "date": "2026-12-14",
     "start": "09h00",
     "end": "12h00",
-    "titre": "Travail en autonomie",
+    "titre": "BE/Projets (Travail en autonomie)",
     "room": "Non attribuée",
-    "prof": "Inconnu"
+    "prof": "Travail en autonomie"
   },
   {
     "date": "2026-12-14",
     "start": "13h30",
     "end": "16h30",
-    "titre": "Travail en autonomie",
+    "titre": "BE/Projets (Travail en autonomie)",
     "room": "Non attribuée",
-    "prof": "Inconnu"
+    "prof": "Travail en autonomie"
   },
   {
     "date": "2026-12-15",
@@ -139,9 +43,9 @@
     "date": "2026-12-15",
     "start": "13h30",
     "end": "16h30",
-    "titre": "Travail en autonomie",
+    "titre": "BE/Projets (Travail en autonomie)",
     "room": "Non attribuée",
-    "prof": "Inconnu"
+    "prof": "Travail en autonomie"
   },
   {
     "date": "2026-12-16",
@@ -179,9 +83,9 @@
     "date": "2026-12-17",
     "start": "10h00",
     "end": "12h00",
-    "titre": "Res. Entreprise - TPB (KINX5AC3) - TG",
-    "room": "Non attribuée",
-    "prof": "Inconnu"
+    "titre": "Res. Entreprise - TPB (Thierry GAYRAUD)",
+    "room": "U3-306",
+    "prof": "Thierry GAYRAUD"
   },
   {
     "date": "2026-12-18",
@@ -190,5 +94,405 @@
     "titre": "Alternant en entreprise",
     "room": "",
     "prof": ""
+  },
+  {
+    "date": "2027-01-04",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "TCP/IP (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-04",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "[EXAMEN] Outils de mod (FB)",
+    "room": "Non attribuée",
+    "prof": "FB"
+  },
+  {
+    "date": "2027-01-04",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Télécoms",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2027-01-04",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Télécoms (Jérôme SOKOLOFF)",
+    "room": "Non attribuée",
+    "prof": "Jérôme SOKOLOFF"
+  },
+  {
+    "date": "2027-01-05",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Anglais (Gérard ROUZIES)",
+    "room": "Non attribuée",
+    "prof": "Gérard ROUZIES"
+  },
+  {
+    "date": "2027-01-05",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Télécoms (Jean-Guy TARTARIN)",
+    "room": "Non attribuée",
+    "prof": "Jean-Guy TARTARIN"
+  },
+  {
+    "date": "2027-01-05",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Télécoms (Jean-Guy TARTARIN)",
+    "room": "Non attribuée",
+    "prof": "Jean-Guy TARTARIN"
+  },
+  {
+    "date": "2027-01-05",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "TCP/IP (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-06",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Réseaux d'opérateurs (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-06",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "CPO (Patrice TORGUET)",
+    "room": "Non attribuée",
+    "prof": "Patrice TORGUET"
+  },
+  {
+    "date": "2027-01-06",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Télécoms (Jean-Guy TARTARIN)",
+    "room": "Non attribuée",
+    "prof": "Jean-Guy TARTARIN"
+  },
+  {
+    "date": "2027-01-06",
+    "start": "15h45",
+    "end": "18h45",
+    "titre": "[GC] Tech. de trans. (Frédéric MOUTIER)",
+    "room": "Non attribuée",
+    "prof": "Frédéric MOUTIER"
+  },
+  {
+    "date": "2027-01-07",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "TCP/IP (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-07",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "[GC] Informatique (ME)",
+    "room": "Non attribuée",
+    "prof": "ME"
+  },
+  {
+    "date": "2027-01-07",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Réseaux d'opérateurs (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-08",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Anglais (Gérard ROUZIES)",
+    "room": "Non attribuée",
+    "prof": "Gérard ROUZIES"
+  },
+  {
+    "date": "2027-01-08",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "[GC] Informatique (Olfa MECHI)",
+    "room": "Non attribuée",
+    "prof": "Olfa MECHI"
+  },
+  {
+    "date": "2027-01-08",
+    "start": "15h00",
+    "end": "17h15",
+    "titre": "[EXAMEN] Administration Système (Philippe LATU)",
+    "room": "Non attribuée",
+    "prof": "Philippe LATU"
+  },
+  {
+    "date": "2027-01-11",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "TCP/IP (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-11",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Télécoms (Jean-Guy TARTARIN)",
+    "room": "Non attribuée",
+    "prof": "Jean-Guy TARTARIN"
+  },
+  {
+    "date": "2027-01-11",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Télécoms",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2027-01-11",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "[GC] Informatique (ME)",
+    "room": "Non attribuée",
+    "prof": "ME"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "[EXAMEN] Réseaux (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Télécoms (Jean-Guy TARTARIN)",
+    "room": "Non attribuée",
+    "prof": "Jean-Guy TARTARIN"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Télécoms (Jérôme SOKOLOFF)",
+    "room": "Non attribuée",
+    "prof": "Jérôme SOKOLOFF"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Bases de données (MUSTAPHA MOJAHID)",
+    "room": "Non attribuée",
+    "prof": "MUSTAPHA MOJAHID"
+  },
+  {
+    "date": "2027-01-13",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "CPO (Patrice TORGUET)",
+    "room": "Non attribuée",
+    "prof": "Patrice TORGUET"
+  },
+  {
+    "date": "2027-01-13",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Réseaux d'opérateurs (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-13",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "PHP (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-13",
+    "start": "15h45",
+    "end": "18h45",
+    "titre": "[GB] Tech. de trans.",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2027-01-14",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "CPO (Andréi ANDRÉI)",
+    "room": "Non attribuée",
+    "prof": "Andréi ANDRÉI"
+  },
+  {
+    "date": "2027-01-14",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "[GC] CPO (Andréi ANDRÉI)",
+    "room": "Non attribuée",
+    "prof": "Andréi ANDRÉI"
+  },
+  {
+    "date": "2027-01-14",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Bases de données (MUSTAPHA MOJAHID)",
+    "room": "Non attribuée",
+    "prof": "MUSTAPHA MOJAHID"
+  },
+  {
+    "date": "2027-01-15",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "[EXAMEN] Informatique (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-15",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Réseaux d'opérateurs (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-18",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "[GC] Informatique (Olfa MECHI)",
+    "room": "Non attribuée",
+    "prof": "Olfa MECHI"
+  },
+  {
+    "date": "2027-01-18",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "[GC] CPO (Patrice TORGUET)",
+    "room": "Non attribuée",
+    "prof": "Patrice TORGUET"
+  },
+  {
+    "date": "2027-01-18",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Télécoms",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2027-01-18",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "[GB] Informatique (Olfa MECHI)",
+    "room": "Non attribuée",
+    "prof": "Olfa MECHI"
+  },
+  {
+    "date": "2027-01-19",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "TCP/IP (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-19",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Télécoms (Jean-Guy TARTARIN)",
+    "room": "Non attribuée",
+    "prof": "Jean-Guy TARTARIN"
+  },
+  {
+    "date": "2027-01-19",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Bases de données (MUSTAPHA MOJAHID)",
+    "room": "Non attribuée",
+    "prof": "MUSTAPHA MOJAHID"
+  },
+  {
+    "date": "2027-01-19",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Bases de données (MUSTAPHA MOJAHID)",
+    "room": "Non attribuée",
+    "prof": "MUSTAPHA MOJAHID"
+  },
+  {
+    "date": "2027-01-20",
+    "start": "08h45",
+    "end": "09h45",
+    "titre": "[EXAMEN] Tech. de Trans. CC",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2027-01-20",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "[EXAMEN] Télécoms (Jérôme SOKOLOFF)",
+    "room": "Non attribuée",
+    "prof": "Jérôme SOKOLOFF"
+  },
+  {
+    "date": "2027-01-21",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "PHP (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-21",
+    "start": "15h45",
+    "end": "16h45",
+    "titre": "[EXAMEN] Tech. de Trans.",
+    "room": "Non attribuée",
+    "prof": "Inconnu"
+  },
+  {
+    "date": "2027-01-22",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "CPO (Patrice TORGUET)",
+    "room": "Non attribuée",
+    "prof": "Patrice TORGUET"
+  },
+  {
+    "date": "2027-01-22",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Réseaux d'opérateurs (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-22",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Réseaux d'opérateurs (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
   }
 ]

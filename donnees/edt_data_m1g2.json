@@ -1,101 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-12-08",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-12-08",
-    "start": "07h45",
-    "end": "09h45",
-    "titre": "BE (M1 non alternants)",
-    "room": "U3-306",
-    "prof": "M1 non alternants"
-  },
-  {
-    "date": "2026-12-09",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-12-09",
-    "start": "07h45",
-    "end": "09h45",
-    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
-    "room": "Non attribuée",
-    "prof": "Travail en autonomie"
-  },
-  {
-    "date": "2026-12-10",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-12-10",
-    "start": "07h45",
-    "end": "09h45",
-    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
-    "room": "Non attribuée",
-    "prof": "Travail en autonomie"
-  },
-  {
-    "date": "2026-12-10",
-    "start": "10h00",
-    "end": "12h00",
-    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
-    "room": "Non attribuée",
-    "prof": "Travail en autonomie"
-  },
-  {
-    "date": "2026-12-11",
-    "start": "",
-    "end": "",
-    "titre": "Alternant en entreprise",
-    "room": "",
-    "prof": ""
-  },
-  {
-    "date": "2026-12-11",
-    "start": "07h45",
-    "end": "09h45",
-    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
-    "room": "Non attribuée",
-    "prof": "Travail en autonomie"
-  },
-  {
-    "date": "2026-12-11",
-    "start": "13h30",
-    "end": "15h30",
-    "titre": "BE (M1 non alternants)",
-    "room": "U3-306",
-    "prof": "M1 non alternants"
-  },
-  {
-    "date": "2026-12-11",
-    "start": "15h45",
-    "end": "17h45",
-    "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
-    "room": "Non attribuée",
-    "prof": "Travail en autonomie"
-  },
-  {
     "date": "2026-12-14",
     "start": "",
     "end": "",
@@ -214,5 +118,445 @@
     "titre": "Projets / BE / TER / Recherche stage / RI (Travail en autonomie)",
     "room": "Non attribuée",
     "prof": "Travail en autonomie"
+  },
+  {
+    "date": "2027-01-04",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "MCPR (Cédric TEYSSIE)",
+    "room": "Non attribuée",
+    "prof": "Cédric TEYSSIE"
+  },
+  {
+    "date": "2027-01-04",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Con. & Aut. (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-04",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Anglais (Gérard ROUZIES)",
+    "room": "Non attribuée",
+    "prof": "Gérard ROUZIES"
+  },
+  {
+    "date": "2027-01-05",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "[EXAMEN] Réseaux Mobiles (Thierry GAYRAUD)",
+    "room": "Non attribuée",
+    "prof": "Thierry GAYRAUD"
+  },
+  {
+    "date": "2027-01-05",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Gest. Réseaux (Emmanuel LAVINAL)",
+    "room": "Non attribuée",
+    "prof": "Emmanuel LAVINAL"
+  },
+  {
+    "date": "2027-01-05",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Sécurité (Eric GONNEAU)",
+    "room": "Non attribuée",
+    "prof": "Eric GONNEAU"
+  },
+  {
+    "date": "2027-01-05",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "MCPR (Patrice TORGUET)",
+    "room": "Non attribuée",
+    "prof": "Patrice TORGUET"
+  },
+  {
+    "date": "2027-01-06",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Con. & Aut. (Abdelmalek BENZEKRI)",
+    "room": "Non attribuée",
+    "prof": "Abdelmalek BENZEKRI"
+  },
+  {
+    "date": "2027-01-06",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Gest. Réseaux (Emmanuel LAVINAL)",
+    "room": "Non attribuée",
+    "prof": "Emmanuel LAVINAL"
+  },
+  {
+    "date": "2027-01-06",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Con. & Aut. (Abdelmalek BENZEKRI)",
+    "room": "Non attribuée",
+    "prof": "Abdelmalek BENZEKRI"
+  },
+  {
+    "date": "2027-01-06",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Con. & Aut. (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-07",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Communication unifiée (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-07",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Sécurité (Eric GONNEAU)",
+    "room": "Non attribuée",
+    "prof": "Eric GONNEAU"
+  },
+  {
+    "date": "2027-01-07",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Sécurité (Eric GONNEAU)",
+    "room": "Non attribuée",
+    "prof": "Eric GONNEAU"
+  },
+  {
+    "date": "2027-01-08",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Con. & Aut. (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-08",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Gestion (OA - Capgemini)",
+    "room": "Non attribuée",
+    "prof": "OA - Capgemini"
+  },
+  {
+    "date": "2027-01-08",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Con. & Aut. (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-08",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Communication unifiée (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-11",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "[GC] Con. & Aut. /TP (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-11",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Com.unifiée (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-11",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Sécurité (Eric GONNEAU)",
+    "room": "Non attribuée",
+    "prof": "Eric GONNEAU"
+  },
+  {
+    "date": "2027-01-11",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Anglais (Gérard ROUZIES)",
+    "room": "Non attribuée",
+    "prof": "Gérard ROUZIES"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Anglais (Gérard ROUZIES)",
+    "room": "Non attribuée",
+    "prof": "Gérard ROUZIES"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Gest. Réseaux (Emmanuel LAVINAL)",
+    "room": "Non attribuée",
+    "prof": "Emmanuel LAVINAL"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Sécurité (Eric GONNEAU)",
+    "room": "Non attribuée",
+    "prof": "Eric GONNEAU"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Con. & Aut. (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-13",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Con. & Aut. (Abdelmalek BENZEKRI)",
+    "room": "Non attribuée",
+    "prof": "Abdelmalek BENZEKRI"
+  },
+  {
+    "date": "2027-01-13",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "TER (KRTX8AD1)",
+    "room": "Non attribuée",
+    "prof": "KRTX8AD1"
+  },
+  {
+    "date": "2027-01-13",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Anglais (Gérard ROUZIES)",
+    "room": "Non attribuée",
+    "prof": "Gérard ROUZIES"
+  },
+  {
+    "date": "2027-01-13",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "MCPR (Cédric TEYSSIE)",
+    "room": "Non attribuée",
+    "prof": "Cédric TEYSSIE"
+  },
+  {
+    "date": "2027-01-14",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "[EXAMEN] Réseaux Mobiles (Yannick PTAK)",
+    "room": "Non attribuée",
+    "prof": "Yannick PTAK"
+  },
+  {
+    "date": "2027-01-14",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Sécurité (Eric GONNEAU)",
+    "room": "Non attribuée",
+    "prof": "Eric GONNEAU"
+  },
+  {
+    "date": "2027-01-14",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Sécurité (Eric GONNEAU)",
+    "room": "Non attribuée",
+    "prof": "Eric GONNEAU"
+  },
+  {
+    "date": "2027-01-14",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Con. & Aut. (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-15",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Gest. Réseaux (Emmanuel LAVINAL)",
+    "room": "Non attribuée",
+    "prof": "Emmanuel LAVINAL"
+  },
+  {
+    "date": "2027-01-15",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Communication unifiée (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-15",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Com. unifiée (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-18",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Com.unifiée (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-18",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Con. & Aut. (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-18",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Con. & Aut. (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-19",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "Anglais (Gérard ROUZIES)",
+    "room": "Non attribuée",
+    "prof": "Gérard ROUZIES"
+  },
+  {
+    "date": "2027-01-19",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Ing. Conc. Mod. (Thierry GAYRAUD)",
+    "room": "Non attribuée",
+    "prof": "Thierry GAYRAUD"
+  },
+  {
+    "date": "2027-01-19",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Con. & Aut. (Abdelmalek BENZEKRI)",
+    "room": "Non attribuée",
+    "prof": "Abdelmalek BENZEKRI"
+  },
+  {
+    "date": "2027-01-19",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Com. unifiée (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-20",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "C o m m u n i ca tion unifiée (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-20",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Con. & Aut. (Abdelmalek BENZEKRI)",
+    "room": "Non attribuée",
+    "prof": "Abdelmalek BENZEKRI"
+  },
+  {
+    "date": "2027-01-20",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Anglais (Gérard ROUZIES)",
+    "room": "Non attribuée",
+    "prof": "Gérard ROUZIES"
+  },
+  {
+    "date": "2027-01-20",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "MCPR (Cédric TEYSSIE)",
+    "room": "Non attribuée",
+    "prof": "Cédric TEYSSIE"
+  },
+  {
+    "date": "2027-01-21",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "[GC] Sécurité (Eric GONNEAU)",
+    "room": "Non attribuée",
+    "prof": "Eric GONNEAU"
+  },
+  {
+    "date": "2027-01-21",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Com. unifiée (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-21",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "Con. & Aut. (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-22",
+    "start": "07h45",
+    "end": "09h45",
+    "titre": "[EXAMEN] Interopérabilité (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-22",
+    "start": "10h00",
+    "end": "12h00",
+    "titre": "Communication unifiée (André AOUN)",
+    "room": "Non attribuée",
+    "prof": "André AOUN"
+  },
+  {
+    "date": "2027-01-22",
+    "start": "13h30",
+    "end": "15h30",
+    "titre": "Con. & Aut. (Rahim KACIMI)",
+    "room": "Non attribuée",
+    "prof": "Rahim KACIMI"
+  },
+  {
+    "date": "2027-01-22",
+    "start": "15h45",
+    "end": "17h45",
+    "titre": "[GB] Sécurité (Eric GONNEAU)",
+    "room": "Non attribuée",
+    "prof": "Eric GONNEAU"
   }
 ]
