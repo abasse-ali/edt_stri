@@ -564,8 +564,30 @@ def mots_de_la_bande(page, zone, x_min_pdf):
     """Mots d'une journée. La bordure du haut est partagée avec la veille : les
     mots posés dessus appartiennent à la journée précédente."""
     bande = page.crop((0, zone['top'], page.width, zone['bottom']), strict=False)
-    return [m for m in bande.extract_words(extra_attrs=["fontname"])
+    mots = [m for m in bande.extract_words(extra_attrs=["fontname"])
             if m['top'] > zone['top'] + 1.0 and m['x0'] >= x_min_pdf - 2]
+    return _sans_regle_des_heures(mots)
+
+
+_HEURE_SEULE = re.compile(r"^\d{1,2}h$")
+
+
+def _sans_regle_des_heures(mots):
+    """Retire la règle « 8h 9h … 18h » imprimée sous la dernière journée.
+
+    Le PDF M1 de janvier 2027 repose cette règle au bas de la page, dans la
+    bande du vendredi 22/01 : ses graduations « 12h » et « 13h », tombées dans
+    le creux entre deux cours, passaient pour des mots orphelins. Ce ne sont
+    pas des cours. On ne retire que ce qui forme une règle — au moins quatre
+    « Nh » sur une même ligne — pour ne pas toucher à un « 12h » écrit dans un
+    titre.
+    """
+    heures = [m for m in mots if _HEURE_SEULE.match(m['text'])]
+    lignes = {}
+    for m in heures:
+        lignes.setdefault(round(m['top']), []).append(m)
+    regle = {id(m) for l in lignes.values() if len(l) >= 4 for m in l}
+    return [m for m in mots if id(m) not in regle]
 
 
 def _porte_deux_cours(grille, mots):
