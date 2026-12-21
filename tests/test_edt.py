@@ -2545,6 +2545,21 @@ def installeur_ne_lit_que_des_modeles_existants():
 # Exécution
 # =====================================================================
 
+@test
+def la_regle_des_heures_sous_le_dernier_jour_nest_pas_un_cours():
+    """Le 22/01/2027, le PDF M1 repose la règle « 8h … 18h » au bas de la page,
+    dans la bande du vendredi : « 12h » et « 13h », tombés entre deux cours,
+    ont déclenché l'alerte « mots orphelins ». Une règle (au moins quatre « Nh »
+    alignés) est écartée ; un « 12h » isolé dans un titre reste lu."""
+    def mot(texte, x, top=391):
+        return {"text": texte, "x0": x, "x1": x + 8, "top": top}
+
+    regle = [mot(f"{h}h", 100 + 60 * i) for i, h in enumerate(range(8, 19))]
+    cours = [mot("Réseaux", 400, 380), mot("12h", 440, 380)]
+    egal([m["text"] for m in lecture_pdf._sans_regle_des_heures(regle + cours)],
+         ["Réseaux", "12h"], "règle écartée, titre conservé")
+
+
 def principale():
     filtre = next((a for a in sys.argv[1:] if not a.startswith("-")), None)
     choisis = [t for t in TESTS if not filtre or filtre in t.__name__]
