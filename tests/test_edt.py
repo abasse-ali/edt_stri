@@ -295,6 +295,41 @@ def deux_semaines_de_vacances_ne_sont_pas_des_journees_perdues():
 
 
 @test
+def une_regle_horaire_oubliee_dans_une_bande_n_est_pas_du_texte_de_cours():
+    """Le PDF de M1 du 21/12 a laissé une règle horaire sous le vendredi 22/01.
+
+    Ses caractères (8h … 18h, Times 8,6 pt à 390,6) s'intercalaient avec ceux
+    des cours : « Odonto - 316 » devenait « Odonto - 316 9h », le professeur
+    était perdu et un faux cours « 18h » apparaissait. Les « 12h » et « 13h »,
+    tombés entre deux cases, ont fait échouer le contrôle des mots orphelins,
+    et la CI a refusé de publier.
+    """
+    def chars(texte, police, haut, x0=100.0):
+        return [{"fontname": police, "text": t, "top": haut, "x0": x0 + 5 * i}
+                for i, t in enumerate(texte)]
+
+    regle = chars("8h9h10h11h12h13h", "Times", 390.6)
+    cours_ = chars("Odonto - 316", "OpenSans", 389.9) + chars("AA", "OpenSans", 379.6)
+    # Intercalés dans la liste comme dans le flux du PDF.
+    flux = [c for paire in zip(regle, cours_) for c in paire] + regle[len(cours_):]
+
+    retenus = lecture_pdf._chars_de_regle(flux, x_min_pdf=95.0)
+    egal(sorted(retenus), sorted(lecture_pdf._cle_char(c) for c in regle),
+         "tous les caractères de la règle, et eux seuls")
+
+    # Une ligne de cours qui contient des heures n'est PAS une règle.
+    horaires = chars("de 8h à 10h", "OpenSans", 389.9)
+    egal(lecture_pdf._chars_de_regle(horaires, x_min_pdf=95.0), set(),
+         "un texte de cours qui cite des heures reste du texte")
+
+    # La colonne des dates, à gauche de la grille, n'entre pas dans la ligne.
+    date = chars("2", "Times", 390.6, x0=78.0)
+    egal(lecture_pdf._chars_de_regle(regle + date, x_min_pdf=95.0),
+         {lecture_pdf._cle_char(c) for c in regle},
+         "le numéro de semaine ne casse pas la reconnaissance de la règle")
+
+
+@test
 def une_date_grisee_signale_une_journee_en_entreprise():
     """Mesures réelles du PDF de L3 : le gris est sur la COLONNE DES DATES.
 

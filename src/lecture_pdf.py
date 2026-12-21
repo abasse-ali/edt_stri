@@ -560,10 +560,46 @@ def _analyser_texte(mots_titre):
     return re.sub(r'\s+', ' ', texte).strip(" -/"), groupe, prof, promo
 
 
+REGLE_HORAIRE = re.compile(r"(?:\d{1,2}h){4,}")
+
+
+def _cle_char(c):
+    return (c['fontname'], round(c['x0'], 2), round(c['top'], 2), c['text'])
+
+
+def _chars_de_regle(chars, x_min_pdf):
+    """Clés des caractères qui forment une règle horaire (« 8h 9h … 18h »).
+
+    Le PDF M1 du 21/12 a laissé une règle horaire entière SOUS les lignes du
+    jeudi et du vendredi de la semaine du 22/01, dans la bande du vendredi.
+    Ses caractères s'intercalaient avec ceux des cours : « Odonto - 316 »
+    devenait « Odonto - 316 9h », « AA » devenait « AA 8h », le professeur
+    était perdu et un faux cours « 18h » naissait ; le contrôle des mots
+    orphelins (12h, 13h, tombés dans un trou entre deux cases) a fait échouer
+    la CI. Une ligne de caractères de même police et même hauteur qui épelle au
+    moins quatre heures de suite n'est jamais du texte de cours.
+    """
+    lignes = {}
+    for c in chars:
+        if c['x0'] >= x_min_pdf - 2:
+            lignes.setdefault((c['fontname'], round(c['top'], 1)), []).append(c)
+    regle = set()
+    for chars_ligne in lignes.values():
+        texte = "".join(c['text'] for c in sorted(chars_ligne, key=lambda c: c['x0'])
+                        if not c['text'].isspace())
+        if REGLE_HORAIRE.fullmatch(texte):
+            regle.update(_cle_char(c) for c in chars_ligne)
+    return regle
+
+
 def mots_de_la_bande(page, zone, x_min_pdf):
     """Mots d'une journée. La bordure du haut est partagée avec la veille : les
     mots posés dessus appartiennent à la journée précédente."""
     bande = page.crop((0, zone['top'], page.width, zone['bottom']), strict=False)
+    regle = _chars_de_regle(bande.chars, x_min_pdf)
+    if regle:
+        bande = bande.filter(
+            lambda o: o.get('object_type') != 'char' or _cle_char(o) not in regle)
     return [m for m in bande.extract_words(extra_attrs=["fontname"])
             if m['top'] > zone['top'] + 1.0 and m['x0'] >= x_min_pdf - 2]
 
