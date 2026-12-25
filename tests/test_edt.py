@@ -2560,6 +2560,43 @@ def la_regle_des_heures_sous_le_dernier_jour_nest_pas_un_cours():
          ["Réseaux", "12h"], "règle écartée, titre conservé")
 
 
+@test
+def moodle_reessaie_apres_une_panne_passagere():
+    """Le 25/12/2026, Moodle a répondu 503 aux deux sources : l'exécution
+    entière a échoué et alerté, alors qu'un nouvel essai quelques secondes plus
+    tard aurait suffi. Une erreur définitive (403) ne doit pas être répétée."""
+    import requests
+
+    class Reponse:
+        def __init__(self, code, texte=""):
+            self.status_code, self.text = code, texte
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise requests.HTTPError(f"{self.status_code} Error", response=self)
+
+    def avec(codes):
+        appels, pauses = [], []
+        suite = iter(codes)
+        vrai_get, vrai_sleep = moodle.requests.get, moodle.time.sleep
+        moodle.requests.get = lambda *a, **k: appels.append(1) or next(suite)
+        moodle.time.sleep = pauses.append
+        try:
+            return moodle.telecharger("https://exemple.test/ics"), len(appels), pauses
+        finally:
+            moodle.requests.get, moodle.time.sleep = vrai_get, vrai_sleep
+
+    ics = calendrier_moodle()
+    texte, appels, pauses = avec([Reponse(503), Reponse(503), Reponse(200, ics)])
+    egal(texte, ics, "calendrier récupéré au 3e essai")
+    egal((appels, pauses), (3, [20, 40]), "deux pauses, doublées")
+
+    texte, appels, _ = avec([Reponse(503)] * moodle.TENTATIVES)
+    egal((texte, appels), (None, moodle.TENTATIVES), "abandon après le dernier essai")
+
+    texte, appels, _ = avec([Reponse(403)])
+    egal((texte, appels), (None, 1), "erreur définitive : pas de nouvel essai")
+
+
 def principale():
     filtre = next((a for a in sys.argv[1:] if not a.startswith("-")), None)
     choisis = [t for t in TESTS if not filtre or filtre in t.__name__]
