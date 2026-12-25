@@ -31,6 +31,7 @@ Le module ne fait que lire et traduire : il ne parle ni à Google, ni à Discord
 
 import html
 import re
+import time
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -40,6 +41,13 @@ from telechargement import variable_env
 
 FUSEAU = ZoneInfo("Europe/Paris")
 TIMEOUT_HTTP = 20
+
+# Moodle répond parfois 503 quelques minutes (maintenance, surcharge) : une
+# seule tentative faisait échouer toute l'exécution et déclenchait une alerte
+# pour une panne qui se résorbe seule. Le 25/12/2026, les deux sources (M1 et
+# Ingé2) sont tombées sur « 503 Service Temporarily Unavailable ».
+TENTATIVES = 4
+PAUSE_ENTRE_TENTATIVES = 20  # secondes, doublée à chaque nouvel essai
 
 # Les calendriers Moodle lus, et la variable qui porte l'adresse de chacun.
 # Une source sans adresse configurée est simplement ignorée.
@@ -143,13 +151,26 @@ def telecharger(url=None):
     if not url:
         print("ℹ️ MOODLE_ICS_URL n'est pas définie : rien à récupérer.")
         return None
-    try:
-        reponse = requests.get(url, timeout=TIMEOUT_HTTP)
-        reponse.raise_for_status()
-    except Exception as e:
-        print(f"❌ Calendrier Moodle inaccessible ({e}).")
-        print(f"   Adresse utilisée : {_masquer(url)}")
-        return None
+    reponse = None
+    for essai in range(1, TENTATIVES + 1):
+        try:
+            reponse = requests.get(url, timeout=TIMEOUT_HTTP)
+            reponse.raise_for_status()
+            break
+        except Exception as e:
+            # Seules les pannes passagères (réseau, 5xx, 429) valent un
+            # nouvel essai : un 403 ou un 404 ne se corrigera pas en attendant.
+            code = getattr(getattr(e, "response", None), "status_code", None)
+            passager = code is None or code >= 500 or code == 429
+            if passager and essai < TENTATIVES:
+                pause = PAUSE_ENTRE_TENTATIVES * 2 ** (essai - 1)
+                print(f"⚠️ Moodle indisponible ({e}) : nouvel essai dans {pause} s "
+                      f"({essai}/{TENTATIVES}).")
+                time.sleep(pause)
+                continue
+            print(f"❌ Calendrier Moodle inaccessible ({e}).")
+            print(f"   Adresse utilisée : {_masquer(url)}")
+            return None
 
     texte = reponse.text
     if "BEGIN:VCALENDAR" not in texte:
